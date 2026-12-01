@@ -1,9 +1,10 @@
 // Entry for make.fun's "The Dinner Table Argument Line".
 //
 // The whole entry is one line, kept below as a constant: an
-// unpopular food opinion -- pineapple belongs on pizza -- defended
-// by pointing out that the "authentic" lasagna on the table is on
-// its third reheat. This program's only job is to write those exact
+// unpopular food opinion -- pineapple on pizza -- defended by
+// pointing out that the "authentic" lasagna Dad is defending has
+// been reheated 4 times since Sunday and predates the mortgage.
+// This program's only job is to write those exact
 // bytes to /output/entry.txt, so every run -- the grader's
 // included -- produces the identical file. Outside the grader,
 // MAKEFUN_OUTPUT_DIR stands in for /output:
@@ -14,7 +15,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const LINE =
-  "Pineapple belongs on pizza — and before anyone lectures me about authenticity, may I remind the table this lasagna is on its third reheat.";
+  "Yes, I put pineapple on the pizza — but before Dad lectures me on authenticity, the lasagna he's defending has been reheated 4 times since Sunday and predates my mortgage.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 mkdirSync(outDir, { recursive: true });
